@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+    <html lang="pt-BR">
+    <head><script src="https://myhub.ia.br/canvas-vendor/tailwind.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afonso de Oliveira — Técnico em Eletrônica</title>
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+    </head>
+    <body class="bg-slate-50 text-slate-800 antialiased">
+    
+    <!-- NAV -->
+    <nav class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur border-b border-slate-800">
+      <div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-1 h-6 bg-emerald-400"></span>
+          <span class="font-semibold text-slate-100 tracking-tight">Afonso de Oliveira</span>
+        </div>
+        <button id="menuBtn" class="md:hidden text-slate-300 hover:text-white text-2xl leading-none">Menu</button>
+        <div id="menu" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+          <a href="#sobre" class="hover:text-emerald-400 transition">Sobre</a>
+          <a href="#habilidades" class="hover:text-emerald-400 transition">Habilidades</a>
+          <a href="#projetos" class="hover:text-emerald-400 transition">Projetos</a>
+          <a href="#formacao" class="hover:text-emerald-400 transition">Formação</a>
+          <a href="#contato" class="hover:text-emerald-400 transition">Contato</a>
+        </div>
+      </div>
+      <div id="menuMobile" class="hidden md:hidden bg-slate-900 border-t border-slate-800 px-5 pb-4 flex flex-col gap-3 text-sm font-medium text-slate-300">
+        <a href="#sobre" class="hover:text-emerald-400">Sobre</a>
+        <a href="#habilidades" class="hover:text-emerald-400">Habilidades</a>
+        <a href="#projetos" class="hover:text-emerald-400">Projetos</a>
+        <a href="#formacao" class="hover:text-emerald-400">Formação</a>
+        <a href="#contato" class="hover:text-emerald-400">Contato</a>
+      </div>
+    </nav>
+    
+    <!-- HERO -->
+    <header class="bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-900 text-white">
+      <div class="max-w-5xl mx-auto px-5 py-20 md:py-28 text-center">
+        <p class="text-emerald-400 font-mono text-sm tracking-widest uppercase mb-4">Técnico em Eletrônica · São Bernardo do Campo/SP</p>
+        <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">Afonso de Oliveira</h1>
+        <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-8">
+          Eletrônica, automação industrial e projetos com Arduino, Micro:bit e CLP.
+          Busco oportunidade como <span class="text-emerald-400 font-medium">Auxiliar Técnico</span>.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="#projetos" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold transition">Ver projetos</a>
+          <a href="#contato" class="px-6 py-3 border border-slate-600 hover:border-emerald-400 hover:text-emerald-400 font-semibold transition">Fale comigo</a>
+        </div>
+      </div>
+    </header>
+    
+    <!-- SOBRE -->
+    <section id="sobre" class="py-20">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="text-3xl font-bold text-slate-900 mb-6">Sobre mim</h2>
+        <div class="grid md:grid-cols-3 gap-8 items-start">
+          <div class="md:col-span-2 text-slate-600 leading-relaxed space-y-4">
+            <p>
+              Tenho 18 anos, moro em Rudge Ramos (São Bernardo do Campo) e sou formado como
+              <strong class="text-slate-900">Técnico em Eletrônica pelo SENAI</strong>. Gosto de tirar ideias do papel:
+              desde um carrinho controlado por Micro:bit até sistemas de refrigeração e semáforos programados em CLP.
+            </p>
+            <p>
+              Pretendo cursar <strong class="text-slate-900">Automação Industrial</strong> à noite e, por isso,
+              procuro uma vaga de meio período pela manhã. Estou focado em evoluir na prática, aprender com quem
+              já atua na área e contribuir com dedicação e responsabilidade.
+            </p>
+          </div>
+          <div class="bg-white border-l-4 border-emerald-500 p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900 mb-4">Informações</h3>
+            <ul class="space-y-3 text-sm text-slate-600">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-500 font-bold mt-0.5">›</span> Rudge Ramos, São Bernardo do Campo/SP
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-500 font-bold mt-0.5">›</span> 18 anos
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-500 font-bold mt-0.5">›</span> Disponibilidade: manhã (6h)
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-500 font-bold mt-0.5">›</span> Inglês básico (em desenvolvimento)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="py-20 bg-white border-y border-slate-200">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="text-3xl font-bold text-slate-900 mb-2">Habilidades técnicas</h2>
+        <p class="text-slate-500 mb-8">Ferramentas e tecnologias que uso nos meus projetos.</p>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="border-l-4 border-emerald-500 bg-slate-50 p-5">
+            <h3 class="font-semibold text-slate-900 mb-3">Instrumentação</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">Multímetro</span><span class="border-b border-slate-300 pb-0.5">Osciloscópio</span><span class="border-b border-slate-300 pb-0.5">Fonte de bancada</span><span class="border-b border-slate-300 pb-0.5">Gerador de funções</span><span class="border-b border-slate-300 pb-0.5">Protoboard</span>
+            </div>
+          </div>
+          <div class="border-l-4 border-emerald-500 bg-slate-50 p-5">
+            <h3 class="font-semibold text-slate-900 mb-3">Montagem</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">Soldagem de placas</span><span class="border-b border-slate-300 pb-0.5">Leitura de esquemas</span>
+            </div>
+          </div>
+          <div class="border-l-4 border-emerald-500 bg-slate-50 p-5">
+            <h3 class="font-semibold text-slate-900 mb-3">Microcontroladores</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">Arduino</span><span class="border-b border-slate-300 pb-0.5">Micro:bit</span><span class="border-b border-slate-300 pb-0.5">ESP32 (noções)</span><span class="border-b border-slate-300 pb-0.5">Bluetooth</span>
+            </div>
+          </div>
+          <div class="border-l-4 border-emerald-500 bg-slate-50 p-5">
+            <h3 class="font-semibold text-slate-900 mb-3">Programação & Automação</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">C/C++ (Arduino)</span><span class="border-b border-slate-300 pb-0.5">Ladder (CLP)</span><span class="border-b border-slate-300 pb-0.5">CadeSimu</span><span class="border-b border-slate-300 pb-0.5">Sensores</span><span class="border-b border-slate-300 pb-0.5">Atuadores</span><span class="border-b border-slate-300 pb-0.5">Painéis elétricos</span>
+            </div>
+          </div>
+          <div class="border-l-4 border-emerald-500 bg-slate-50 p-5 md:col-span-2">
+            <h3 class="font-semibold text-slate-900 mb-3">Modelagem 3D</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">SolidWorks (desenho de peças)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- PROJETOS -->
+    <section id="projetos" class="py-20">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="text-3xl font-bold text-slate-900 mb-2">Projetos</h2>
+        <p class="text-slate-500 mb-8">Projetos que desenvolvi — alguns com documentação online pública.</p>
+        <div class="grid md:grid-cols-2 gap-6">
+    
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="bg-gradient-to-r from-slate-800 to-slate-900 h-2"></div>
+            <div class="p-6 flex-1">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-emerald-600 text-xs font-bold tracking-widest uppercase">Projeto 01</span>
+                <span class="text-xs font-medium text-slate-500">Micro:bit · SolidWorks</span>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 mb-2">Carrinho robótico controlado por Micro:bit</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                Veículo controlado por outro Micro:bit, com estrutura em MDF projetada no SolidWorks
+                e parada automática por sensor de proximidade.
+              </p>
+            </div>
+            <div class="px-6 pb-5">
+              <a href="https://manualmaker.com/projeto/peixe-controlavel-com-microbit/" class="text-emerald-600 font-medium text-sm hover:underline">Ver documentação →</a>
+            </div>
+          </article>
+    
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="bg-gradient-to-r from-emerald-600 to-emerald-500 h-2"></div>
+            <div class="p-6 flex-1">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-emerald-600 text-xs font-bold tracking-widest uppercase">Projeto 02</span>
+                <span class="text-xs font-medium text-slate-500">Arduino</span>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 mb-2">Sinalizador de proximidade</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                Sensor detecta aproximação e aciona alerta sonoro e luminoso, com intensidade
+                crescente conforme a distância diminui.
+              </p>
+            </div>
+          </article>
+    
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="bg-gradient-to-r from-cyan-600 to-emerald-500 h-2"></div>
+            <div class="p-6 flex-1">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-emerald-600 text-xs font-bold tracking-widest uppercase">Projeto 03</span>
+                <span class="text-xs font-medium text-slate-500">Arduino · DHT22 · Ultrassônico</span>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 mb-2">Monitoramento de reservatório</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                Sistema que mede nível de líquido com sensor ultrassônico e temperatura com DHT22.
+                Ao atingir o limite, aciona servo por 7s simulando vazão, com LEDs indicadores e buzzer intermitente.
+              </p>
+            </div>
+            <div class="px-6 pb-5">
+              <a href="https://wokwi.com/projects/432308530725410817" class="text-emerald-600 font-medium text-sm hover:underline">Ver simulação (Wokwi) →</a>
+            </div>
+          </article>
+    
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="bg-gradient-to-r from-amber-500 to-orange-400 h-2"></div>
+            <div class="p-6 flex-1">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-emerald-600 text-xs font-bold tracking-widest uppercase">Projeto 04</span>
+                <span class="text-xs font-medium text-slate-500">CLP · Ladder · CadeSimu</span>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 mb-2">Semáforo em CLP/Ladder</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                Lógica de programação de um quarteirão com regras de funcionamento do semáforo,
+                simulada em CadeSimu.
+              </p>
+            </div>
+          </article>
+    
+          <article class="bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col md:col-span-2">
+            <div class="bg-gradient-to-r from-purple-600 to-indigo-500 h-2"></div>
+            <div class="p-6">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-emerald-600 text-xs font-bold tracking-widest uppercase">Projeto 05</span>
+                <span class="text-xs font-medium text-slate-500">Projeto em grupo · Integração com IA</span>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 mb-2">Aplicativo de dispensa virtual com IA</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Desenvolvimento de um aplicativo de dispensa virtual em equipe, com integração de
+                inteligência artificial em seu funcionamento (projeto acadêmico).
+              </p>
+            </div>
+          </article>
+    
+        </div>
+      </div>
+    </section>
+    
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="py-20 bg-white border-y border-slate-200">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="text-3xl font-bold text-slate-900 mb-8">Formação & Cursos</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+    
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-4">Formação</h3>
+            <div class="space-y-4">
+              <div class="border-l-4 border-emerald-500 pl-4">
+                <p class="font-semibold text-slate-900">Técnico em Eletrônica</p>
+                <p class="text-sm text-slate-500">SENAI Roberto Simonsen · 2024–2025</p>
+              </div>
+              <div class="border-l-4 border-slate-300 pl-4">
+                <p class="font-semibold text-slate-900">Ensino Médio</p>
+                <p class="text-sm text-slate-500">Colégio Legado do Saber · 2023–2025</p>
+              </div>
+            </div>
+          </div>
+    
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-4">Cursos complementares (SENAI · 2024)</h3>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600">
+              <span class="border-b border-slate-300 pb-0.5">Fundamentos da IA</span><span class="border-b border-slate-300 pb-0.5">Gestão de Projetos</span><span class="border-b border-slate-300 pb-0.5">Segurança Cibernética</span><span class="border-b border-slate-300 pb-0.5">Design Thinking</span><span class="border-b border-slate-300 pb-0.5">Indústria 4.0</span><span class="border-b border-slate-300 pb-0.5">Web 3.0</span><span class="border-b border-slate-300 pb-0.5">Gestão do Tempo</span>
+            </div>
+          </div>
+    
+        </div>
+      </div>
+    </section>
+    
+    <!-- CONTATO -->
+    <section id="contato" class="py-20 bg-gradient-to-br from-slate-900 to-emerald-900 text-white">
+      <div class="max-w-3xl mx-auto px-5 text-center">
+        <h2 class="text-3xl font-bold mb-4">Vamos conversar?</h2>
+        <p class="text-slate-300 mb-8">Estou disponível para oportunidades de meio período na manhã na região do ABC Paulista.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mb-8">
+          <a href="mailto:afonso530deoliveira@gmail.com" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold transition">E-mail</a>
+          <a href="tel:+5511945501999" class="px-6 py-3 border border-slate-600 hover:border-emerald-400 hover:text-emerald-400 font-semibold transition">(11) 94550-1999</a>
+        </div>
+        <div class="flex justify-center gap-5 text-sm text-slate-300">
+          <a href="https://www.linkedin.com/in/afonso-oliveira-2545ab408/" class="hover:text-emerald-400 transition">LinkedIn</a>
+          <span class="text-slate-600">·</span>
+          <a href="https://wokwi.com/projects/432308530725410817" class="hover:text-emerald-400 transition">Wokwi</a>
+          <span class="text-slate-600">·</span>
+          <a href="https://manualmaker.com/projeto/peixe-controlavel-com-microbit/" class="hover:text-emerald-400 transition">Manual Maker</a>
+        </div>
+      </div>
+    </section>
+    
+    <footer class="bg-slate-950 text-slate-500 text-center text-sm py-6">
+      <p>© 2026 Afonso de Oliveira · Técnico em Eletrônica</p>
+    </footer>
+    
+    <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const menuMobile = document.getElementById('menuMobile');
+      menuBtn.addEventListener('click', () => {
+        menuMobile.classList.toggle('hidden');
+      });
+      menuMobile.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => menuMobile.classList.add('hidden'));
+      });
+    </script>
+    
+    </body>
+    </html>
